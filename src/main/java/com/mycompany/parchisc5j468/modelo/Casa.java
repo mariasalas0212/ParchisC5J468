@@ -4,6 +4,9 @@
  */
 package com.mycompany.parchisc5j468.modelo;
 
+import java.awt.Component;
+import java.awt.Graphics;
+
 /**
  *
  * @author Maria Jesús
@@ -32,4 +35,14 @@ public class Casa {
     public Ficha getFicha(int posicion){
         return fichas[posicion];
     }
+    
+    public void dibujar(Component component, Graphics g){
+       if (fichas != null){
+           for (int indice = 0;indice<fichas.length;indice ++){
+               if(fichas[indice] != null){
+                   fichas[indice].dibujar(component, g);
+               }
+           }
+       }
+   }
 }

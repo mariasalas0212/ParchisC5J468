@@ -4,6 +4,7 @@
  */
 package com.mycompany.parchisc5j468.controlador;
 
+import com.mycompany.parchisc5j468.modelo.AreaJuego;
 import com.mycompany.parchisc5j468.modelo.Ficha;
 import com.mycompany.parchisc5j468.modelo.Posicion;
 import com.mycompany.parchisc5j468.vista.GUIJuego;
@@ -28,19 +29,22 @@ public class ControladorJuego implements ActionListener, MouseListener{
     private PanelControl panelControl;
     private GUIPrincipal guiPrincipal;
     private Ficha ficha;
+    private AreaJuego areaJuego;
     
     public ControladorJuego(GUIPrincipal guiPrincipal){
         this.guiPrincipal=guiPrincipal;
         guiJuego=new GUIJuego(this);
         panelJuego=guiJuego.getPanelJuego();
+        areaJuego=new AreaJuego();
         panelControl=guiJuego.getPanelControl();
         guiJuego.setVisible(true);
-        ficha=new Ficha(new Posicion(100,100),new ImageIcon("./src/main/resources/img/pieceyellow.png"),"Amarillo");
+        ficha=new Ficha(new Posicion(453,468),new ImageIcon("./src/main/resources/img/pieceyellow.png"),"Amarillo");
         //453,468
     }
     
     public void dibujar(Component c, Graphics g){
         ficha.dibujar(c, g);
+        areaJuego.dibujar(c, g);
     }
 
     @Override
@@ -75,11 +79,11 @@ public class ControladorJuego implements ActionListener, MouseListener{
 
     @Override
     public void mousePressed(MouseEvent e) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        
     }
 
     @Override
     public void mouseReleased(MouseEvent e) {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+        
     }
 }
