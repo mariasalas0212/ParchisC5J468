@@ -9,7 +9,7 @@ package com.mycompany.parchisc5j468.modelo;
  * @author Maria Jesús
  */
 public class CeldaEspecial extends Celda{
-    private String tipo;
+    protected String tipo;
     
     public CeldaEspecial(Posicion posicion, String tipo) {
         super(posicion);

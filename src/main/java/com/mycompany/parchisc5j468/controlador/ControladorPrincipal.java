@@ -7,6 +7,7 @@ package com.mycompany.parchisc5j468.controlador;
 import com.mycompany.parchisc5j468.vista.GUICreditos;
 import com.mycompany.parchisc5j468.vista.GUIHistoriaJuego;
 import com.mycompany.parchisc5j468.vista.GUIInstrucciones;
+import com.mycompany.parchisc5j468.vista.GUIJugador;
 import com.mycompany.parchisc5j468.vista.GUIPrincipal;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
@@ -21,6 +22,8 @@ public class ControladorPrincipal implements ActionListener{
     private GUIInstrucciones guiInstrucciones;
     private GUIHistoriaJuego guiHistoriaJuego;
     private ControladorJuego controladorJuego;
+    private GUIJugador guiJugador;
+    
 
     public ControladorPrincipal() {
         guiPrincipal=new GUIPrincipal(this);
@@ -28,6 +31,7 @@ public class ControladorPrincipal implements ActionListener{
         guiCreditos = new GUICreditos(this);
         guiInstrucciones = new GUIInstrucciones(this);
         guiHistoriaJuego = new GUIHistoriaJuego(this);
+        guiJugador=new GUIJugador();
         
     }
     

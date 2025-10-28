@@ -16,7 +16,6 @@ public class PanelJuego extends javax.swing.JPanel {
     private ImageIcon tableroGrafico;
     private ImageIcon ficha;
     private ControladorJuego controlador;
-    
     /**
      * Creates new form PanelJuego
      */

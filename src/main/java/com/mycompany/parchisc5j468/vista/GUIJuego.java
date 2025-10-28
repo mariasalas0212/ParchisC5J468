@@ -5,6 +5,7 @@
 package com.mycompany.parchisc5j468.vista;
 
 import com.mycompany.parchisc5j468.controlador.ControladorJuego;
+import javax.swing.JOptionPane;
 
 /**
  *
@@ -29,6 +30,14 @@ public class GUIJuego extends javax.swing.JFrame {
 
     public PanelJuego getPanelJuego() {
         return panelJuego;
+    }
+    
+    public void showMessage(String mensaje){
+        JOptionPane.showMessageDialog(null, mensaje);
+    }
+    
+    public int inputRespuesta(String mensaje){
+        return JOptionPane.showConfirmDialog(null, mensaje);
     }
     
     
